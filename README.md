@@ -2,11 +2,11 @@
 
 Sitio web de Cable a Tierra.
 
-## Descripcion
+## Descripción
 
 Cable a Tierra es un proyecto web en desarrollo.
 
-## Instalacion
+## Instalación
 
 ```bash
 # Clonar el repositorio
